@@ -2,7 +2,7 @@
 
 services:
   mongo:
-    image: mongo:8.0
+    image: mongo:8.0.40
     container_name: mongodb
     restart: always
     ports:

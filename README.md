@@ -2,7 +2,7 @@
 
 `dom-db` provisions the MongoDB stack used by the DOM project. It includes:
 
-- MongoDB 8.0 (pinned to `mongo:8.0`)
+- MongoDB 8.0.40 (pinned to `mongo:8.0.40`)
 - `mongo-express` for web-based database access
 - persistent external Docker volumes for database storage
 - one-time database initialization through [mongo-init.js](./mongo-init.js)
